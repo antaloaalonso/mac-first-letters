@@ -1,6 +1,18 @@
-# Finding the sheet that carries a mark
+# Recovering letter strokes from X-rays and locating the sheet that carries them
 
 **Vesuvius Challenge · November 2026 · Antonio Alonso-Stepanov**
+
+On PHerc. 306B, I reconstructed the middle strokes of **ΤΟ (tau–omicron)** twice, using separate sets of original X-ray exposures. On PHerc. Paris 4, I used measurements from **four CT scans** to locate a mark on winding 13. Both tools and their test data are linked below.
+
+## Do the letter strokes repeat in separate X-rays?
+
+![Top row shows the published tau and omicron and their tracing. Bottom row shows the tested band reconstructed from each of two disjoint exposure groups.](detector-to-surface/evidence/306B-tau-omicron-comparison.png)
+
+**Read the top row first.** Liam Warner and Nicola Bodill reported these letters. The amber bars at the edges mark the vertical extent of the band I reconstructed. In the two lower panels, look for the upright of tau on the left and the curved side of omicron on the right. Some strokes remain faint or broken. The two reconstructions use the same grayscale range.
+
+I used the tracing to score the result. In group A, a randomly chosen traced stroke pixel scored above a nearby paper pixel **92.8%** of the time; in group B, **91.8%** (AUC, with ties counted at half weight). The separate reconstructions let another researcher check whether the underlying X-rays reproduce a proposed stroke. The same test on the published **ΑΙ (alpha–iota)** pair scored 0.875 and 0.846. [Alpha–iota images](detector-to-surface/evidence/306B-reader.jpg) · [Tau–omicron measurements](detector-to-surface/evidence/306B-TO-metrics.json) · [Original discovery and credits](detector-to-surface/SOURCES.md)
+
+## Which sheet carries the Paris 4 mark?
 
 A mark in PHerc. Paris 4 appeared in four independent CT acquisitions, yet the nearest mesh triangles placed parts of its outline on three windings. Measuring the papyrus around each point resolved 277 assignments. **259 belong to winding 13**, five to winding 12 and thirteen to winding 14. The mark measures 1.17 × 0.75 mm. Its interpretation and the scroll’s title remain open.
 
