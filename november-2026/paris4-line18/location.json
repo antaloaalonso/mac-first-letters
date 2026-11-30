@@ -1,0 +1,32 @@
+{
+  "scroll": "PHerc. Paris 4",
+  "column": -12,
+  "line": 18,
+  "released_images": {
+    "April": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20260701183126-w038-045/ink-detection/downsampled/PHercParis4-20260701183126-2.4um-0.22m-78keV-volume-20260411134726-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+    "June": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20260623143441-w038-045/ink-detection/downsampled/PHercParis4-20260623143441-1.129um-0.23m-78keV-volume-20260608103018-L1-20260709123958-mrg20736-1um-s1z2-tile256-stride128-ds8.jpg"
+  },
+  "reference_banner_xyxy": [
+    3290,
+    1642,
+    4114,
+    1742
+  ],
+  "native_region": {
+    "banner_xyxy": [
+      3274,
+      1625,
+      4120,
+      1763
+    ],
+    "july_xyxy": [
+      4302,
+      2407,
+      5601,
+      2631
+    ],
+    "source": "PHercParis4/segments/20260701183126-w038-045/mesh/20260701183126-on-20260411134726-2.4um.tifxyz/",
+    "measurable": 287934
+  },
+  "physical_word_span_mm": 38.759024780728076
+}

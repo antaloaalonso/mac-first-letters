@@ -1,8 +1,12 @@
-# Recovering letter strokes from X-rays and locating the sheet that carries them
+# A candidate reading below the printed text of PHerc. Paris 4
 
 **Vesuvius Challenge · November 2026 · Antonio Alonso-Stepanov**
 
-On PHerc. 306B, I reconstructed the middle strokes of **ΤΟ (tau–omicron)** twice, using separate sets of original X-ray exposures. On PHerc. Paris 4, I used measurements from **four CT scans** to locate a mark on winding 13. Both tools and their test data are linked below.
+In **column −12, line 18**, I propose a Greek verb ending five lines below the last line transcribed for this column in the 2024 edition. The lower strokes are already visible in released images. My contribution is a specific reading tested against **the same scribe’s handwriting, three independent CT acquisitions, and the physical sheet**. The beginning of the word is unclear, so a longer compound remains possible. Priority relative to other readers is unknown.
+
+![The same line of running text in the publicly released April and June 2026 ink images](paris4-line18/released-line18.jpg)
+
+The proposed reading is at the right end. Gaps are visible in the June image. I aligned a published occurrence in column −3 using beta and the final nu. **The other seven letter positions matched better at the predicted location than at all ten displaced positions in each scan.** Of 195 positions tested on line 18, 92 passed the sheet-assignment criteria and 87 of those landed on winding 41. This is running text. The separate winding-13 lead below concerns the title search. [Source images, coordinates and scale](paris4-line18/location.json) · [2024 edition](https://www.iris.unina.it/handle/11588/985203)
 
 ## Do the letter strokes repeat in separate X-rays?
 
