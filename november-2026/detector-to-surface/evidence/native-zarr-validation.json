@@ -1,0 +1,83 @@
+[
+  {
+    "name": "combined",
+    "shape": [
+      25,
+      104,
+      180
+    ],
+    "exact": true,
+    "transform": [
+      {
+        "type": "scale",
+        "scale": [
+          9.362,
+          18.724,
+          18.724
+        ]
+      },
+      {
+        "type": "translation",
+        "translation": [
+          -112.34400939941406,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "name": "angular-a",
+    "shape": [
+      25,
+      104,
+      180
+    ],
+    "exact": true,
+    "transform": [
+      {
+        "type": "scale",
+        "scale": [
+          9.362,
+          18.724,
+          18.724
+        ]
+      },
+      {
+        "type": "translation",
+        "translation": [
+          -112.34400939941406,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "name": "angular-b",
+    "shape": [
+      25,
+      104,
+      180
+    ],
+    "exact": true,
+    "transform": [
+      {
+        "type": "scale",
+        "scale": [
+          9.362,
+          18.724,
+          18.724
+        ]
+      },
+      {
+        "type": "translation",
+        "translation": [
+          -112.34400939941406,
+          0,
+          0
+        ]
+      }
+    ]
+  }
+]

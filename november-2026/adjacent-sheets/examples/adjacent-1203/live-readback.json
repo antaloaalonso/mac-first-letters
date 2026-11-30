@@ -1,0 +1,34 @@
+{
+  "joint_profiles": 3111,
+  "different_validity": 0,
+  "arrays": {
+    "listed_ct": {
+      "compared": 874191,
+      "identical": 874191,
+      "max_error": 0,
+      "p99_error": 0.0,
+      "verified_source_sha256": "f362cd09e19c5f6d5119d7f183424eca298666e515c7ceadbc5be9ef93356f92"
+    },
+    "fine_ct": {
+      "compared": 874191,
+      "identical": 874191,
+      "max_error": 0,
+      "p99_error": 0.0,
+      "verified_source_sha256": "0b77d3ac3ca15b0bf0fd071c4b6c33519f4d216bbd28d3b69e6a05a2dd2aaf9e"
+    },
+    "listed_surface": {
+      "compared": 874191,
+      "identical": 874191,
+      "max_error": 0,
+      "p99_error": 0.0,
+      "verified_source_sha256": "a8b9b04d857e1645afefae9cf57aa37dd18d5354975d4d818d0c8baf51d286ab"
+    },
+    "fine_surface": {
+      "compared": 874191,
+      "identical": 874191,
+      "max_error": 0,
+      "p99_error": 0.0,
+      "verified_source_sha256": "0f557b0554349c075189523339bc82356ee9e1b853ba03229de62c2c647241bb"
+    }
+  }
+}

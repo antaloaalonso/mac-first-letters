@@ -1,0 +1,17 @@
+{
+  "bounds": [
+    2.625,
+    2.625,
+    25.125,
+    15.625
+  ],
+  "lateral_um": 18.724,
+  "shape": [
+    104,
+    180
+  ],
+  "common_points": 18720,
+  "max_native_position_error_um": 0.0,
+  "minimum_normal_dot": 0.9999997615814209,
+  "input": "Native tifxyz, demarcated on the original atlas mesh"
+}

@@ -1,0 +1,234 @@
+{
+  "number_of_phases": 16,
+  "contributing_frames": 5949,
+  "ct": {
+    "heldout_native_ct_detail_cc": 0.7937432949888068,
+    "disjoint_ct_detail_cc": 0.6220054804197289,
+    "disjoint_ink_detail_cc": 0.5440191235443713,
+    "calibration": [
+      709239.6382151486,
+      83.38817266613044
+    ]
+  },
+  "measures": {
+    "public full-context fusion": {
+      "auc": 0.9696276776007866,
+      "positive": 14700,
+      "background": 11783,
+      "mean_difference": 0.2876794072346246
+    },
+    "listed native CT": {
+      "ahn forward": {
+        "auc": 0.9702652125944157,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": 106.69269625154652
+      },
+      "trace forward": {
+        "auc": 0.9212564250006207,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": 50.59570239841673
+      },
+      "forward": {
+        "auc": 0.9673376408188668,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": 0.2543068383317851
+      },
+      "ahn reverse": {
+        "auc": 0.42340271439136634,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": -2.4426531478245153
+      },
+      "trace reverse": {
+        "auc": 0.5788806455281765,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": -1.855738400936204
+      },
+      "reverse": {
+        "auc": 0.47619862814004493,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": -0.004163067579287166
+      }
+    },
+    "raw reconstruction": {
+      "ahn forward": {
+        "auc": 0.9551855116993755,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": 105.26739746700684
+      },
+      "trace forward": {
+        "auc": 0.8620179308250501,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": 36.263715072042565
+      },
+      "forward": {
+        "auc": 0.947084044175253,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": 0.19809744321565081
+      },
+      "ahn reverse": {
+        "auc": 0.5708047365598196,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": 1.3925254589657285
+      },
+      "trace reverse": {
+        "auc": 0.5986611000166849,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": 0.165887018135777
+      },
+      "reverse": {
+        "auc": 0.5976269166751823,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": 0.0010853486884332894
+      }
+    },
+    "angular A": {
+      "ahn forward": {
+        "auc": 0.9163868908337331,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": 70.14418709994393
+      },
+      "trace forward": {
+        "auc": 0.8555265772607948,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": 24.9158121726158
+      },
+      "forward": {
+        "auc": 0.927913603190576,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": 0.11563093047104944
+      },
+      "ahn reverse": {
+        "auc": 0.5443491603549677,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": 1.8608509780896156
+      },
+      "trace reverse": {
+        "auc": 0.6233335556067457,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": 1.1516934000961783
+      },
+      "reverse": {
+        "auc": 0.5952461144009501,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": 0.0024539971400446975
+      }
+    },
+    "angular B": {
+      "ahn forward": {
+        "auc": 0.9043678630749592,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": 66.18026098939959
+      },
+      "trace forward": {
+        "auc": 0.8512501464983855,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": 17.719490676352017
+      },
+      "forward": {
+        "auc": 0.9179058640344876,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": 0.09297244153174958
+      },
+      "ahn reverse": {
+        "auc": 0.5497800301483574,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": 0.979642030112565
+      },
+      "trace reverse": {
+        "auc": 0.5018807217362036,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": 0.15125475939336042
+      },
+      "reverse": {
+        "auc": 0.5419154916485817,
+        "positive": 14700,
+        "background": 11783,
+        "mean_difference": 0.0005961318526780529
+      }
+    }
+  },
+  "by_traced_character": {
+    "tau": {
+      "listed native CT": {
+        "auc": 0.9881931345311539,
+        "positive": 7299,
+        "background": 4938,
+        "mean_difference": 0.2969401067037539
+      },
+      "raw reconstruction": {
+        "auc": 0.977678758459952,
+        "positive": 7299,
+        "background": 4938,
+        "mean_difference": 0.23511543597177065
+      },
+      "angular A": {
+        "auc": 0.9657283678345836,
+        "positive": 7299,
+        "background": 4938,
+        "mean_difference": 0.12902270986078343
+      },
+      "angular B": {
+        "auc": 0.9699785491901192,
+        "positive": 7299,
+        "background": 4938,
+        "mean_difference": 0.13281525043323217
+      }
+    },
+    "omicron": {
+      "listed native CT": {
+        "auc": 0.9455925959098128,
+        "positive": 7401,
+        "background": 3951,
+        "mean_difference": 0.20518079381115212
+      },
+      "raw reconstruction": {
+        "auc": 0.8652985800827054,
+        "positive": 7401,
+        "background": 3951,
+        "mean_difference": 0.14297687529577907
+      },
+      "angular A": {
+        "auc": 0.8447072093214845,
+        "positive": 7401,
+        "background": 3951,
+        "mean_difference": 0.09170193896289972
+      },
+      "angular B": {
+        "auc": 0.7935515017756875,
+        "positive": 7401,
+        "background": 3951,
+        "mean_difference": 0.044414303263737555
+      }
+    }
+  },
+  "reference": "The same human tracing that identifies the published claimed letters. These are positive-control data and this is not an independent discovery.",
+  "original_depth_check": {
+    "order": 1,
+    "shift": 0,
+    "train": 0.9948175941614993,
+    "held": 0.9951051365172519
+  }
+}

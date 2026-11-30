@@ -1,0 +1,91 @@
+{
+  "prior_meshes": 229,
+  "bounding_overlap": 119,
+  "matching_sources": [
+    [
+      "published parent",
+      252
+    ],
+    [
+      "seed/PHerc1203-middle-adjacent-forms-minus",
+      2645
+    ],
+    [
+      "seed/PHerc1203-middle-adjacent-forms-plus",
+      1016
+    ],
+    [
+      "seed/PHerc1203-x02412-y03497-z10735",
+      731
+    ],
+    [
+      "seed/PHerc1203-x02456-y03459-z10948",
+      10
+    ],
+    [
+      "seed/PHerc1203-x03421-y03834-z09822",
+      1795
+    ],
+    [
+      "seed/PHerc1203-x03453-y03601-z09982",
+      474
+    ],
+    [
+      "extensions/PHerc1203-tracks-at-original-rows/listed/mesh",
+      112
+    ],
+    [
+      "extensions/PHerc1203-x02436-y03015-z11462/listed/mesh",
+      48
+    ],
+    [
+      "extensions/PHerc1203-x02456-y03459-z10948/listed/mesh",
+      598
+    ],
+    [
+      "extensions/PHerc1203-x03186-y03529-z09842/listed/mesh",
+      2741
+    ],
+    [
+      "extensions/PHerc1203-x03186-y03529-z09842/listed-on-fine-paper/mesh",
+      1748
+    ],
+    [
+      "extensions/PHerc1203-x03186-y03529-z09842-down/listed/mesh",
+      2037
+    ],
+    [
+      "extensions/PHerc1203-x03186-y03529-z09842-left/listed/mesh",
+      548
+    ],
+    [
+      "extensions/PHerc1203-x03186-y03529-z09842-right/listed/mesh",
+      1508
+    ],
+    [
+      "extensions/PHerc1203-x03186-y03529-z09842-up/listed/mesh",
+      518
+    ],
+    [
+      "extensions/PHerc1203-x03189-y03826-z09998/listed/mesh",
+      17
+    ],
+    [
+      "extensions/PHerc1203-x03268-y03651-z09760/listed/mesh",
+      1415
+    ]
+  ],
+  "threshold_um": 60,
+  "minimum_normal_alignment": 0.65,
+  "areas_cm2": {
+    "largest_candidate": {
+      "all": 3.7183400808790026,
+      "no_prior_ray_intersection": 2.6974418898435033
+    },
+    "raw_verified_subset": {
+      "all": 0.1766302229766552,
+      "no_prior_ray_intersection": 0.10970794693639618
+    }
+  },
+  "limitation": "No prior normal-ray intersection in this enumerated local library does not establish global novelty."
+}

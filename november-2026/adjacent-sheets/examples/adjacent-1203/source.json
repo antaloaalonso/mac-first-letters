@@ -1,0 +1,22 @@
+{
+  "scroll": "PHerc1203",
+  "source_mesh": "auto_grown_20260720090842117_flatboi",
+  "source_revision": "9831e7930bbe0f8c899aaa130f2bbd9eff795110",
+  "source_xyz": "native voxels of each acquisition",
+  "registration_holdout_um": [
+    2.068497153734097,
+    3.9994986855012904
+  ],
+  "full_grid_origin_yx": [
+    152,
+    184
+  ],
+  "pitch_um": 93.62,
+  "selection": "Spatial crop selected on joint material support before inspecting ink predictions.",
+  "profile_sources": {
+    "listed": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1203/volumes/20250820131727-9.362um-1.2m-113keV-masked.zarr/0",
+    "fine": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1203/volumes/20260319130212-2.403um-0.2m-77keV-masked.zarr/2",
+    "listed-m7": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1203/representations/predictions/surfaces/20250820131727-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+    "fine-m7": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1203/representations/predictions/surfaces/20260319130212-surface-20260413222639-surface-m7-L2-th0.2.zarr/0"
+  }
+}

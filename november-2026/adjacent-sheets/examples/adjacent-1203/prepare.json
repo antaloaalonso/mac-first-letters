@@ -1,0 +1,65 @@
+{
+  "shape_yx": [
+    51,
+    63
+  ],
+  "origin_mesh_uv": [
+    8.0,
+    8.0
+  ],
+  "step_in_mesh_nodes": 0.5,
+  "grid_origin_yx": [
+    152,
+    184
+  ],
+  "listed_to_fine_xyz": [
+    [
+      3.8969517061458134,
+      -0.0019075017136032102,
+      -0.001829539866392338,
+      100.1103378956932
+    ],
+    [
+      0.0019123706378536554,
+      3.8969456434952576,
+      0.005191765237441359,
+      -136.92406527703167
+    ],
+    [
+      0.0018244499042339157,
+      -0.00519355609867489,
+      3.8969457230305125,
+      -30925.25293726151
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "listed": {
+    "mesh": "listed-parent.tifxyz",
+    "native_voxel_um": 9.362,
+    "ct": {
+      "array": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1203/volumes/20250820131727-9.362um-1.2m-113keV-masked.zarr/0",
+      "native_voxels_per_array_voxel": 1
+    },
+    "surface": {
+      "array": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1203/representations/predictions/surfaces/20250820131727-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+      "native_voxels_per_array_voxel": 1
+    }
+  },
+  "fine": {
+    "mesh": "fine-parent.tifxyz",
+    "native_voxel_um": 2.403,
+    "ct": {
+      "array": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1203/volumes/20260319130212-2.403um-0.2m-77keV-masked.zarr/2",
+      "native_voxels_per_array_voxel": 4
+    },
+    "surface": {
+      "array": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc1203/representations/predictions/surfaces/20260319130212-surface-20260413222639-surface-m7-L2-th0.2.zarr/0",
+      "native_voxels_per_array_voxel": 4
+    }
+  }
+}

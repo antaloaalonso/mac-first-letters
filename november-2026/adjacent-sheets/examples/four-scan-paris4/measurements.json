@@ -1,0 +1,35 @@
+{
+  "primary": "April 78 keV, original-inward orientation established away from winding 11. Agreement on both boundaries of W10 and the separated inward interval. The other acquisition must independently resolve a material gap.",
+  "april_inward": 8847,
+  "independent_support": {
+    "June": 5780,
+    "Diamond": 5821,
+    "Energy": 799
+  },
+  "fourth_observable_on_three": 601,
+  "earlier_supported_positions": 1475,
+  "three_acquisitions": {
+    "points": 4067,
+    "area_mm2": 1.1637469953857362,
+    "largest_component_mm2": 0.16624518588650972,
+    "component_only_area_mm2": 1.2064659653697163,
+    "overlap_prior_interpolation": 561,
+    "prior_within_35um": 462
+  },
+  "all_four": {
+    "points": 448,
+    "area_mm2": 0.08743344491813332,
+    "largest_component_mm2": 0.020815855357795954,
+    "component_only_area_mm2": 0.08743344491813332,
+    "overlap_prior_interpolation": 50,
+    "prior_within_35um": 40
+  },
+  "april_energy": {
+    "points": 799,
+    "area_mm2": 0.2197213494218886,
+    "largest_component_mm2": 0.04449726745951921,
+    "component_only_area_mm2": 0.2451927752699703,
+    "overlap_prior_interpolation": 74,
+    "prior_within_35um": 58
+  }
+}

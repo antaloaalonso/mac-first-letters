@@ -1,0 +1,197 @@
+{
+  "geometry": {
+    "atlas_xywh": [
+      1114,
+      1034,
+      360,
+      208
+    ],
+    "full_input_xywh": [
+      666,
+      666,
+      832,
+      832
+    ],
+    "primary": "The listed CT Reader and Studio only. Distributed local response and central height only; raw projection contrast is withheld.",
+    "searched": 313,
+    "selection_hp_cc": 0.45918794492996945,
+    "candidate_score": 0.10930975930492753,
+    "physical_dimensions_mm": [
+      3.37032,
+      1.947296
+    ]
+  },
+  "physical": {
+    "phases": [
+      "phase-00",
+      "phase-01",
+      "phase-02",
+      "phase-03",
+      "phase-04",
+      "phase-05",
+      "phase-06",
+      "phase-07",
+      "phase-08",
+      "phase-09",
+      "phase-10",
+      "phase-11",
+      "phase-12",
+      "phase-13",
+      "phase-14",
+      "phase-15",
+      "phase-16",
+      "phase-17",
+      "phase-18",
+      "phase-19",
+      "phase-20",
+      "phase-21",
+      "phase-22",
+      "phase-23",
+      "phase-24",
+      "phase-25",
+      "phase-26",
+      "phase-27",
+      "phase-28",
+      "phase-29",
+      "phase-30",
+      "phase-31"
+    ],
+    "frames": 10289,
+    "detector_bytes": 7049543424,
+    "heldout_voxels": 124800,
+    "heldout_native_ct_cc": 0.6543982024276729,
+    "heldout_ct_detail_cc": 0.6339842441642521,
+    "disjoint_exposures_detail_cc": 0.9380372280355819,
+    "projection_grayscale_fit": [
+      427638.6312311304,
+      110.69848526663351
+    ],
+    "reader_peak_positions": 2552,
+    "reader_comparison": {
+      "published": {
+        "central_detail_auc_on_reader_peaks": 0.5225732916261305,
+        "roughness_auc_on_reader_peaks": 0.6101135181331748,
+        "signed_depth_contrast_auc_on_reader_peaks": 0.4317400652632148
+      },
+      "projection": {
+        "central_detail_auc_on_reader_peaks": 0.5156233813686809,
+        "roughness_auc_on_reader_peaks": 0.5758485709878212,
+        "signed_depth_contrast_auc_on_reader_peaks": 0.4830529300886391
+      },
+      "split0": {
+        "central_detail_auc_on_reader_peaks": 0.514829126017908,
+        "roughness_auc_on_reader_peaks": 0.5737057142471084,
+        "signed_depth_contrast_auc_on_reader_peaks": 0.4823911210049364
+      },
+      "split1": {
+        "central_detail_auc_on_reader_peaks": 0.5160808910297986,
+        "roughness_auc_on_reader_peaks": 0.5734395549580226,
+        "signed_depth_contrast_auc_on_reader_peaks": 0.4838330400091882
+      }
+    },
+    "working_xy_um": 18.724,
+    "working_z_um": 9.362
+  },
+  "readers": {
+    "original listed CT forward": {
+      "eligible": 9581,
+      "full_listed_studio_hpcc": 0.5860547198822037,
+      "full_listed_reader_hpcc": 0.2579691343947538
+    },
+    "original listed CT reverse": {
+      "eligible": 9581,
+      "full_listed_studio_hpcc": 0.10765355111292121,
+      "full_listed_reader_hpcc": 0.355911289962859
+    },
+    "raw backprojection forward": {
+      "eligible": 9581,
+      "full_listed_studio_hpcc": 0.3097378839403518,
+      "full_listed_reader_hpcc": 0.35312144286289376
+    },
+    "raw backprojection reverse": {
+      "eligible": 9581,
+      "full_listed_studio_hpcc": -0.05067330718703599,
+      "full_listed_reader_hpcc": 0.2696084713215907
+    },
+    "angular group A forward": {
+      "eligible": 9581,
+      "full_listed_studio_hpcc": 0.35724549255556964,
+      "full_listed_reader_hpcc": 0.307603778993903
+    },
+    "angular group A reverse": {
+      "eligible": 9581,
+      "full_listed_studio_hpcc": -0.01326758460724147,
+      "full_listed_reader_hpcc": 0.20386284553361375
+    },
+    "angular group B forward": {
+      "eligible": 9581,
+      "full_listed_studio_hpcc": 0.3032916108750086,
+      "full_listed_reader_hpcc": 0.3903259099197468
+    },
+    "angular group B reverse": {
+      "eligible": 9581,
+      "full_listed_studio_hpcc": -0.03952361980391835,
+      "full_listed_reader_hpcc": 0.32179457943206585
+    },
+    "forward cross checks": {
+      "published_vs_raw": 0.5497547716139204,
+      "disjoint_angles": 0.8088929676688648,
+      "displaced": [
+        [
+          0.8118734166594357,
+          0.15906275804781758
+        ],
+        [
+          0.7801920741272085,
+          0.20818379492167643
+        ],
+        [
+          0.8172601417254667,
+          0.1950951679399397
+        ],
+        [
+          0.8145198213148487,
+          0.08079192787620576
+        ],
+        [
+          0.8191715977707831,
+          0.07482310260987572
+        ],
+        [
+          0.8156037894420035,
+          0.08711482431965853
+        ]
+      ]
+    },
+    "reverse cross checks": {
+      "published_vs_raw": 0.6924733802854764,
+      "disjoint_angles": 0.8004331339045964,
+      "displaced": [
+        [
+          0.8294605472496959,
+          0.135828265389325
+        ],
+        [
+          0.8111169704977186,
+          0.11742388939429493
+        ],
+        [
+          0.7985094937172186,
+          0.28497045114306924
+        ],
+        [
+          0.8508505297599005,
+          0.037974386190143955
+        ],
+        [
+          0.8327085428576714,
+          0.18074150418026405
+        ],
+        [
+          0.8927605334712477,
+          0.3399738250847393
+        ]
+      ]
+    }
+  }
+}

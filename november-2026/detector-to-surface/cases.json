@@ -1,0 +1,143 @@
+{
+  "125": {
+    "scroll": "PHerc. 125",
+    "geometry": "examples/125/surface.npz",
+    "detector_wh": [
+      2208,
+      1104
+    ],
+    "native_pitch_um": 9.362,
+    "lateral_example_pitch_um": 18.724,
+    "half_turn_height_vox": 496.79999999999995,
+    "turn": 5.75,
+    "views_per_turn": 13000,
+    "reference_frames": [
+      50,
+      175,
+      320
+    ],
+    "sample_stage": "5.1/instrument/positioners/mrsz",
+    "angle_stage": "5.1/measurement/mrsrot",
+    "dataset": "entry_0000/instrument/det3/data",
+    "frames_per_file": 100,
+    "scan_metadata_url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0125/projections/20250720091415/HA/SCROLLS_HEL_4.681um_113keV_1.2m_binmean_2_PHerc_0125_HA_0001/SCROLLS_HEL_4.681um_113keV_1.2m_binmean_2_PHerc_0125_HA_0001.h5",
+    "detector_url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0125/projections/20250720091415/HA/SCROLLS_HEL_4.681um_113keV_1.2m_binmean_2_PHerc_0125_HA_0001/scan{scan:04d}/det3_{shard:04d}.h5",
+    "detector_axis": 73.50640888699058,
+    "coarse_center_xy": [
+      4207.5,
+      4207.5
+    ],
+    "affine_level3_to_published": [
+      [
+        1.0,
+        -1.759357524871228e-17,
+        -1.9999999999999944
+      ],
+      [
+        1.759357524871228e-17,
+        1.0,
+        -1.9999999999999971
+      ]
+    ],
+    "fine_xy_shift": [
+      2.0,
+      1.0
+    ],
+    "reference_native_z": 6264,
+    "source_license": "Vesuvius Challenge data, CC BY-NC 4.0"
+  },
+  "306B": {
+    "scroll": "PHerc. 306B",
+    "geometry": "examples/306B/surface.npz",
+    "detector_wh": [
+      2528,
+      1200
+    ],
+    "native_pitch_um": 8.64,
+    "lateral_example_pitch_um": 17.28,
+    "half_turn_height_vox": 525.0,
+    "turn": 5.8,
+    "views_per_turn": 13000,
+    "reference_frames": [
+      50,
+      175,
+      320
+    ],
+    "sample_stage": "5.1/instrument/positioners/mrsz",
+    "angle_stage": "5.1/measurement/mrsrot",
+    "dataset": "entry_0000/instrument/det3/data",
+    "frames_per_file": 100,
+    "scan_metadata_url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001.h5",
+    "detector_url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan{scan:04d}/det3_{shard:04d}.h5",
+    "detector_axis": 210.49074074074247,
+    "coarse_center_xy": [
+      4431.5,
+      4431.5
+    ],
+    "affine_level3_to_published": [
+      [
+        1.0,
+        -0.0,
+        -1.0
+      ],
+      [
+        0.0,
+        1.0,
+        -1.0
+      ]
+    ],
+    "fine_xy_shift": [
+      0.0,
+      0.0
+    ],
+    "reference_native_z": 9210,
+    "source_license": "Vesuvius Challenge data, CC BY-NC 4.0"
+  },
+  "306B-TO": {
+    "scroll": "PHerc. 306B",
+    "geometry": "examples/306B-TO/surface.npz",
+    "detector_wh": [
+      2528,
+      1200
+    ],
+    "native_pitch_um": 8.64,
+    "lateral_example_pitch_um": 17.28,
+    "half_turn_height_vox": 525.0,
+    "turn": 5.8,
+    "views_per_turn": 13000,
+    "reference_frames": [
+      50,
+      175,
+      320
+    ],
+    "sample_stage": "5.1/instrument/positioners/mrsz",
+    "angle_stage": "5.1/measurement/mrsrot",
+    "dataset": "entry_0000/instrument/det3/data",
+    "frames_per_file": 100,
+    "scan_metadata_url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001.h5",
+    "detector_url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan{scan:04d}/det3_{shard:04d}.h5",
+    "detector_axis": 210.49074074074247,
+    "coarse_center_xy": [
+      4431.5,
+      4431.5
+    ],
+    "affine_level3_to_published": [
+      [
+        1.0,
+        -0.0,
+        -1.0
+      ],
+      [
+        0.0,
+        1.0,
+        -1.0
+      ]
+    ],
+    "fine_xy_shift": [
+      0.0,
+      0.0
+    ],
+    "reference_native_z": 9210,
+    "source_license": "Vesuvius Challenge data, CC BY-NC 4.0"
+  }
+}

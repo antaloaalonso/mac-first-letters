@@ -1,0 +1,18 @@
+{
+  "listed": {
+    "cc": 0.9999999999999999,
+    "mean_absolute_difference": 0.0
+  },
+  "raw": {
+    "cc": 0.9999999999999999,
+    "mean_absolute_difference": 0.0
+  },
+  "angular_a": {
+    "cc": 1.0,
+    "mean_absolute_difference": 0.0
+  },
+  "angular_b": {
+    "cc": 0.9999999999999999,
+    "mean_absolute_difference": 0.0
+  }
+}

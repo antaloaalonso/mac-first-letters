@@ -1,0 +1,18 @@
+{
+  "listed": {
+    "cc": 0.9999999999474988,
+    "mean_absolute_difference": 1.6548606957735248e-08
+  },
+  "raw": {
+    "cc": 0.9997624315728023,
+    "mean_absolute_difference": 0.0020285160727858353
+  },
+  "angular_a": {
+    "cc": 0.9994670391042847,
+    "mean_absolute_difference": 0.0019109002558998704
+  },
+  "angular_b": {
+    "cc": 0.9994898464133811,
+    "mean_absolute_difference": 0.0015909786924030603
+  }
+}

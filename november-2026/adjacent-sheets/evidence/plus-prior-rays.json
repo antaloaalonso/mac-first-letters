@@ -1,0 +1,75 @@
+{
+  "prior_meshes": 229,
+  "bounding_overlap": 115,
+  "matching_sources": [
+    [
+      "published parent",
+      1
+    ],
+    [
+      "seed/PHerc1203-middle-adjacent-forms-plus",
+      37
+    ],
+    [
+      "seed/PHerc1203-x02436-y03015-z11462",
+      2
+    ],
+    [
+      "seed/PHerc1203-x02456-y03459-z10948",
+      4
+    ],
+    [
+      "seed/PHerc1203-x03294-y03889-z09913",
+      571
+    ],
+    [
+      "extensions/PHerc1203-x02436-y03015-z11462/listed/mesh",
+      473
+    ],
+    [
+      "extensions/PHerc1203-x02456-y03459-z10948/listed/mesh",
+      2114
+    ],
+    [
+      "extensions/PHerc1203-x03186-y03529-z09842/listed/mesh",
+      10
+    ],
+    [
+      "extensions/PHerc1203-x03186-y03529-z09842-down/listed/mesh",
+      344
+    ],
+    [
+      "extensions/PHerc1203-x03186-y03529-z09842-left/listed/mesh",
+      1
+    ],
+    [
+      "extensions/PHerc1203-x03186-y03529-z09842-right/listed/mesh",
+      1600
+    ],
+    [
+      "extensions/PHerc1203-x03186-y03529-z09842-up/listed/mesh",
+      275
+    ],
+    [
+      "extensions/PHerc1203-x03189-y03826-z09998/listed/mesh",
+      196
+    ],
+    [
+      "extensions/PHerc1203-x03268-y03651-z09760/listed/mesh",
+      233
+    ]
+  ],
+  "threshold_um": 60,
+  "minimum_normal_alignment": 0.65,
+  "areas_cm2": {
+    "largest_candidate": {
+      "all": 2.5463366233510953,
+      "no_prior_ray_intersection": 2.005892277526442
+    },
+    "raw_verified_subset": {
+      "all": 0.040406355077720946,
+      "no_prior_ray_intersection": 0.03339544464688515
+    }
+  },
+  "limitation": "No prior normal-ray intersection in this enumerated local library does not establish global novelty."
+}

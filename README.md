@@ -1,5 +1,7 @@
 # mac-first-letters
 
+**November 2026.** Recover adjacent papyrus surfaces, reproduce the winding-13 result on PHerc. Paris 4, and reconstruct ink evidence from original X-ray exposures. [Research results and runnable examples](november-2026/README.md)
+
 Hunt for First Letters on an Apple-silicon laptop. No NVIDIA GPU, no bulk volume downloads.
 
 **seed → GrowPatch surface → stream-render from the open-data bucket → ink inference on MPS**

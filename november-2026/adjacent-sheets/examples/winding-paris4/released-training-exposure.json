@@ -1,0 +1,109 @@
+{
+  "provenance": {
+    "labels": "1bf04b8ebf457286c88e627b575a30f8bb35b3a5953874b52f70ffdd185b7be1",
+    "unlabelled_parents": "317236b403cd5b40032ce6fffeb0ea19cd1f57d7361b76a38106aca1358807de"
+  },
+  "regions": {
+    "W13 original fixed mark": {
+      "n": 1100,
+      "minimum_to_positive_scribble_mm": 4.366005654824719,
+      "minimum_to_any_scribble_mm": 4.366005654824719,
+      "within60um_of_any_label": 0,
+      "p10_p50_to_any_click_mm": [
+        4.522147043972553,
+        4.767811792295278
+      ],
+      "labeled_student_parent": {
+        "inside_source_parent": 0,
+        "within_inference_context_of_parent": 0,
+        "minimum_axis_clearance_mm": 3.4156593749999997
+      },
+      "labeled_teacher_context": {
+        "inside_source_parent": 0,
+        "within_inference_context_of_parent": 0,
+        "minimum_axis_clearance_mm": 3.3388593749999997
+      },
+      "unlabelled_student_parent": {
+        "inside_source_parent": 0,
+        "within_inference_context_of_parent": 0,
+        "minimum_axis_clearance_mm": 1.2511875
+      }
+    },
+    "W13 four-scan assigned ink face": {
+      "n": 259,
+      "minimum_to_positive_scribble_mm": 4.363191731479099,
+      "minimum_to_any_scribble_mm": 4.363191731479099,
+      "within60um_of_any_label": 0,
+      "p10_p50_to_any_click_mm": [
+        4.470279296424646,
+        4.782482455551582
+      ],
+      "labeled_student_parent": {
+        "inside_source_parent": 0,
+        "within_inference_context_of_parent": 0,
+        "minimum_axis_clearance_mm": 3.4445906249999996
+      },
+      "labeled_teacher_context": {
+        "inside_source_parent": 0,
+        "within_inference_context_of_parent": 0,
+        "minimum_axis_clearance_mm": 3.3677906249999996
+      },
+      "unlabelled_student_parent": {
+        "inside_source_parent": 0,
+        "within_inference_context_of_parent": 0,
+        "minimum_axis_clearance_mm": 1.2728484375
+      }
+    },
+    "W13 four-scan assigned halo of 76.8 um": {
+      "n": 8547,
+      "minimum_to_positive_scribble_mm": 4.351660998862597,
+      "minimum_to_any_scribble_mm": 4.351660998862597,
+      "within60um_of_any_label": 0,
+      "p10_p50_to_any_click_mm": [
+        4.468717661000831,
+        4.778115552660108
+      ],
+      "labeled_student_parent": {
+        "inside_source_parent": 0,
+        "within_inference_context_of_parent": 0,
+        "minimum_axis_clearance_mm": 3.381034776306152
+      },
+      "labeled_teacher_context": {
+        "inside_source_parent": 0,
+        "within_inference_context_of_parent": 0,
+        "minimum_axis_clearance_mm": 3.304234776306152
+      },
+      "unlabelled_student_parent": {
+        "inside_source_parent": 0,
+        "within_inference_context_of_parent": 0,
+        "minimum_axis_clearance_mm": 1.2202034591674804
+      }
+    },
+    "W10 inward material near-face mark": {
+      "n": 376,
+      "minimum_to_positive_scribble_mm": 3.438639538746009,
+      "minimum_to_any_scribble_mm": 3.438639538746009,
+      "within60um_of_any_label": 0,
+      "p10_p50_to_any_click_mm": [
+        3.6435863054581503,
+        3.865173006858017
+      ],
+      "labeled_student_parent": {
+        "inside_source_parent": 0,
+        "within_inference_context_of_parent": 0,
+        "minimum_axis_clearance_mm": 2.1316054687499997
+      },
+      "labeled_teacher_context": {
+        "inside_source_parent": 0,
+        "within_inference_context_of_parent": 0,
+        "minimum_axis_clearance_mm": 2.0548054687499997
+      },
+      "unlabelled_student_parent": {
+        "inside_source_parent": 0,
+        "within_inference_context_of_parent": 0,
+        "minimum_axis_clearance_mm": 1.19560546875
+      }
+    }
+  },
+  "scope": "Published native Paris 4 3D supervision and parent boxes. Complete upstream training histories for each pretrained model are not established."
+}

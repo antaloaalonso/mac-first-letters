@@ -1,0 +1,6 @@
+numpy==2.5.4
+scipy==1.18.1
+requests==2.34.2
+numcodecs==0.16.6
+tifffile==2026.10.15
+opencv-python-headless==5.0.0.93

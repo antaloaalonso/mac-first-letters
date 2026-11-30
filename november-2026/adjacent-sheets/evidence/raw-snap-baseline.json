@@ -1,0 +1,94 @@
+{
+  "minus": {
+    "results": {
+      "fixed depth": {
+        "n": 4163,
+        "within20": 2293,
+        "fraction": 0.550804708143166,
+        "p50_p90_um": [
+          11.6875,
+          91.3125
+        ]
+      },
+      "anchored field": {
+        "n": 4163,
+        "within20": 2834,
+        "fraction": 0.6807590679798222,
+        "p50_p90_um": [
+          0.0,
+          86.62150573730469
+        ]
+      },
+      "raw midpoint with field fallback": {
+        "n": 4163,
+        "within20": 3928,
+        "fraction": 0.9435503242853711,
+        "p50_p90_um": [
+          0.0,
+          0.0
+        ]
+      },
+      "raw-constrained probability peak": {
+        "n": 4163,
+        "within20": 3939,
+        "fraction": 0.9461926495315878,
+        "p50_p90_um": [
+          0.0,
+          6.998497009277344
+        ]
+      }
+    },
+    "changed_on_heldout": 1361,
+    "missing_primary_raw": 464,
+    "new_verified_complete_cm2": 0.2635503714665788,
+    "new_candidate_complete_cm2": 3.1415843565171286,
+    "biggest_candidate_cm2": 2.541139740479437,
+    "raw_confirmed_nodes": 15376
+  },
+  "plus": {
+    "results": {
+      "fixed depth": {
+        "n": 3925,
+        "within20": 2298,
+        "fraction": 0.5854777070063695,
+        "p50_p90_um": [
+          7.0625,
+          77.3125
+        ]
+      },
+      "anchored field": {
+        "n": 3925,
+        "within20": 1890,
+        "fraction": 0.48152866242038217,
+        "p50_p90_um": [
+          21.076004028320312,
+          119.41241455078125
+        ]
+      },
+      "raw midpoint with field fallback": {
+        "n": 3925,
+        "within20": 3630,
+        "fraction": 0.9248407643312102,
+        "p50_p90_um": [
+          0.0,
+          2.315805053710937
+        ]
+      },
+      "raw-constrained probability peak": {
+        "n": 3925,
+        "within20": 3609,
+        "fraction": 0.9194904458598726,
+        "p50_p90_um": [
+          0.0,
+          7.0625
+        ]
+      }
+    },
+    "changed_on_heldout": 2018,
+    "missing_primary_raw": 457,
+    "new_verified_complete_cm2": 0.12105876636864821,
+    "new_candidate_complete_cm2": 2.2151147203068504,
+    "biggest_candidate_cm2": 1.1303882047141087,
+    "raw_confirmed_nodes": 13427
+  }
+}
